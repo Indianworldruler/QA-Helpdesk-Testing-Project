@@ -1,0 +1,97 @@
+2026-12-10T19:40:30,632 INFO  Started TC-02 | Valid user login | Positive
+2026-12-10T19:40:30,635 INFO  Initialise Chrome with a fresh temporary profile
+2026-12-10T19:40:32,795 INFO  Navigate to login.html
+2026-12-10T19:40:33,726 INFO  Enter demonstration credentials and submit the login form
+2026-12-10T19:40:33,972 INFO  Verify normal-user dashboard
+2026-12-10T19:40:33,973 INFO  Passed: normal-user dashboard
+2026-12-10T19:40:33,984 INFO  Verify signed-in username
+2026-12-10T19:40:33,984 INFO  Passed: signed-in username
+2026-12-10T19:40:34,109 INFO  Screenshot saved screenshots/passed/2026-12-10T14-10-30.428055Z/TC-02-Valid-user-login-Positive-1796911833988.png
+2026-12-10T19:40:34,111 INFO  Completed TC-02 | Valid user login | Positive status=PASS
+2026-12-10T19:40:34,359 INFO  Started TC-04 | Administrator login | Authentication
+2026-12-10T19:40:34,359 INFO  Initialise Chrome with a fresh temporary profile
+2026-12-10T19:40:35,086 INFO  Navigate to login.html
+2026-12-10T19:40:35,142 INFO  Enter demonstration credentials and submit the login form
+2026-12-10T19:40:35,306 INFO  Verify administrator dashboard
+2026-12-10T19:40:35,306 INFO  Passed: administrator dashboard
+2026-12-10T19:40:35,321 INFO  Verify administrator navigation
+2026-12-10T19:40:35,321 INFO  Passed: administrator navigation
+2026-12-10T19:40:35,331 INFO  Verify Total tickets
+2026-12-10T19:40:35,331 INFO  Passed: Total tickets
+2026-12-10T19:40:35,341 INFO  Verify Open
+2026-12-10T19:40:35,341 INFO  Passed: Open
+2026-12-10T19:40:35,351 INFO  Verify In Progress
+2026-12-10T19:40:35,351 INFO  Passed: In Progress
+2026-12-10T19:40:35,361 INFO  Verify Resolved
+2026-12-10T19:40:35,361 INFO  Passed: Resolved
+2026-12-10T19:40:35,371 INFO  Verify Registered users
+2026-12-10T19:40:35,371 INFO  Passed: Registered users
+2026-12-10T19:40:35,460 INFO  Screenshot saved screenshots/passed/2026-12-10T14-10-30.428055Z/TC-04-Administrator-login-Authentication-1796911835371.png
+2026-12-10T19:40:35,461 INFO  Completed TC-04 | Administrator login | Authentication status=PASS
+2026-12-10T19:40:35,558 INFO  Started TC-07 | Edit support ticket | CRUD – Update
+2026-12-10T19:40:35,558 INFO  Initialise Chrome with a fresh temporary profile
+2026-12-10T19:40:36,172 INFO  Navigate to login.html
+2026-12-10T19:40:36,213 INFO  Enter demonstration credentials and submit the login form
+2026-12-10T19:40:36,357 INFO  Navigate to tickets.html
+2026-12-10T19:40:36,380 INFO  Open ticket HD-1001
+2026-12-10T19:40:36,429 INFO  Edit subject, description and priority
+2026-12-10T19:40:36,656 INFO  Verify update confirmation
+2026-12-10T19:40:36,656 INFO  Passed: update confirmation
+2026-12-10T19:40:36,657 INFO  Reload the page
+2026-12-10T19:40:36,691 INFO  Verify saved subject
+2026-12-10T19:40:36,691 INFO  Passed: saved subject
+2026-12-10T19:40:36,700 INFO  Verify saved description
+2026-12-10T19:40:36,701 INFO  Passed: saved description
+2026-12-10T19:40:36,709 INFO  Verify saved priority
+2026-12-10T19:40:36,709 INFO  Passed: saved priority
+2026-12-10T19:40:36,808 INFO  Screenshot saved screenshots/passed/2026-12-10T14-10-30.428055Z/TC-07-Edit-support-ticket-CRUD-Update-1796911836710.png
+2026-12-10T19:40:36,808 INFO  Completed TC-07 | Edit support ticket | CRUD – Update status=PASS
+2026-12-10T19:40:36,902 INFO  Started TC-08 | Delete support ticket | CRUD – Delete
+2026-12-10T19:40:36,902 INFO  Initialise Chrome with a fresh temporary profile
+2026-12-10T19:40:37,474 INFO  Navigate to login.html
+2026-12-10T19:40:37,588 INFO  Enter demonstration credentials and submit the login form
+2026-12-10T19:40:37,744 INFO  Navigate to manage-tickets.html
+2026-12-10T19:40:37,757 INFO  Open ticket HD-1001
+2026-12-10T19:40:37,824 INFO  Delete ticket and confirm the dialogue
+2026-12-10T19:40:37,906 INFO  Verify deletion confirmation
+2026-12-10T19:40:37,906 INFO  Passed: deletion confirmation
+2026-12-10T19:40:37,917 INFO  Verify ticket removed from queue
+2026-12-10T19:40:37,917 INFO  Passed: ticket removed from queue
+2026-12-10T19:40:37,917 INFO  Reload the page
+2026-12-10T19:40:37,940 INFO  Verify deletion persists
+2026-12-10T19:40:37,940 INFO  Passed: deletion persists
+2026-12-10T19:40:38,052 INFO  Screenshot saved screenshots/passed/2026-12-10T14-10-30.428055Z/TC-08-Delete-support-ticket-CRUD-Delete-1796911837940.png
+2026-12-10T19:40:38,053 INFO  Completed TC-08 | Delete support ticket | CRUD – Delete status=PASS
+2026-12-10T19:40:38,148 INFO  Started TC-10 | Restrict unauthorised admin access | Authorisation
+2026-12-10T19:40:38,149 INFO  Initialise Chrome with a fresh temporary profile
+2026-12-10T19:40:38,739 INFO  Navigate to login.html
+2026-12-10T19:40:38,772 INFO  Enter demonstration credentials and submit the login form
+2026-12-10T19:40:38,936 INFO  Verify admin navigation hidden
+2026-12-10T19:40:38,936 INFO  Passed: admin navigation hidden
+2026-12-10T19:40:38,936 INFO  Navigate to admin-dashboard.html
+2026-12-10T19:40:38,967 INFO  Verify direct admin navigation denied
+2026-12-10T19:40:38,968 INFO  Passed: direct admin navigation denied
+2026-12-10T19:40:38,977 INFO  Verify normal user retained
+2026-12-10T19:40:38,977 INFO  Passed: normal user retained
+2026-12-10T19:40:39,088 INFO  Screenshot saved screenshots/passed/2026-12-10T14-10-30.428055Z/TC-10-Restrict-unauthorised-admin-access-Authorisation-1796911838978.png
+2026-12-10T19:40:39,088 INFO  Completed TC-10 | Restrict unauthorised admin access | Authorisation status=PASS
+2026-12-10T19:40:39,182 INFO  Started TC-11 | Logout and session validation | Functional
+2026-12-10T19:40:39,182 INFO  Initialise Chrome with a fresh temporary profile
+2026-12-10T19:40:39,746 INFO  Navigate to login.html
+2026-12-10T19:40:39,784 INFO  Enter demonstration credentials and submit the login form
+2026-12-10T19:40:39,918 INFO  Log out
+2026-12-10T19:40:39,963 INFO  Verify user session cleared
+2026-12-10T19:40:39,963 INFO  Passed: user session cleared
+2026-12-10T19:40:39,963 INFO  Navigate to user-dashboard.html
+2026-12-10T19:40:39,997 INFO  Verify user protected page redirects
+2026-12-10T19:40:39,997 INFO  Passed: user protected page redirects
+2026-12-10T19:40:39,997 INFO  Navigate to login.html
+2026-12-10T19:40:40,007 INFO  Enter demonstration credentials and submit the login form
+2026-12-10T19:40:40,101 INFO  Log out
+2026-12-10T19:40:40,137 INFO  Verify admin session cleared
+2026-12-10T19:40:40,137 INFO  Passed: admin session cleared
+2026-12-10T19:40:40,137 INFO  Navigate to admin-dashboard.html
+2026-12-10T19:40:40,180 INFO  Verify admin protected page redirects
+2026-12-10T19:40:40,180 INFO  Passed: admin protected page redirects
+2026-12-10T19:40:40,264 INFO  Screenshot saved screenshots/passed/2026-12-10T14-10-30.428055Z/TC-11-Logout-and-session-validation-Functional-1796911840180.png
+2026-12-10T19:40:40,264 INFO  Completed TC-11 | Logout and session validation | Functional status=PASS
