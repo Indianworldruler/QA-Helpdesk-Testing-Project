@@ -1,0 +1,10 @@
+2026-12-09T15:26:16.298Z cypress/e2e/TC-01.cy.js
+TC-01 | New user registration | Functional passed
+2026-12-09T15:26:19.331Z cypress/e2e/TC-03.cy.js
+TC-03 | Invalid user login | Negative passed
+2026-12-09T15:26:23.415Z cypress/e2e/TC-05.cy.js
+TC-05 | Create support ticket | CRUD – Create passed
+2026-12-09T15:26:26.592Z cypress/e2e/TC-06.cy.js
+TC-06 | View support ticket | CRUD – Read passed
+2026-12-09T15:26:30.404Z cypress/e2e/TC-09.cy.js
+TC-09 | Search and filter tickets | Functional passed

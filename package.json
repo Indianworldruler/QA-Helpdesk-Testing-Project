@@ -1,0 +1,12 @@
+{
+  "name": "qa-helpdesk-testing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "node cypress/run.cjs"
+  },
+  "devDependencies": {
+    "cypress": "16.5.1"
+  }
+}

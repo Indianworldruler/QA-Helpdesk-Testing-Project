@@ -1,0 +1,10 @@
+node_modules/
+.ci/
+.DS_Store
+cypress/screenshots/
+cypress/reports/
+cypress/logs/
+selenium-tests/screenshots/
+selenium-tests/reports/
+selenium-tests/logs/
+selenium-tests/target/

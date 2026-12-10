@@ -1,0 +1,203 @@
+[75:1209/152610.003555:ERROR:udev_watcher.cc(51)] Failed to initialize a udev monitor.
+
+DevTools listening on ws://127.0.0.1:34051/devtools/browser/d5fd05f8-ba15-4135-80a6-b28ff9e097b3
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        14.5.4                                                                         │
+  │ Browser:        Electron 130 (headless)                                                        │
+  │ Node Version:   v24.22.3 (/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node │
+  │                 )                                                                              │
+  │ Specs:          5 found (TC-01.cy.js, TC-03.cy.js, TC-05.cy.js, TC-06.cy.js, TC-09.cy.js)      │
+  │ Searched:       cypress/e2e/**/*.cy.{js,jsx,ts,tsx}                                            │
+  │ Experiments:    experimentalInteractiveRunEvents=true                                          │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  TC-01.cy.js                                                                     (1 of 5)
+
+
+  QA Helpdesk
+    ✓ TC-01 | New user registration | Functional (2062ms)
+
+
+  1 passing (3s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     2 seconds                                                                        │
+  │ Spec Ran:     TC-01.cy.js                                                                      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /tmp/help-fresh/QA_Helpdesk_Testing_Project/cypress/screenshots/passed/2026-12-0     (1280x720)
+     9T15-26-10-745Z-262/TC-01  New user registration  Functional.png                               
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  TC-03.cy.js                                                                     (2 of 5)
+
+
+  QA Helpdesk
+    ✓ TC-03 | Invalid user login | Negative (964ms)
+
+
+  1 passing (1s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     1 second                                                                         │
+  │ Spec Ran:     TC-03.cy.js                                                                      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /tmp/help-fresh/QA_Helpdesk_Testing_Project/cypress/screenshots/passed/2026-12-0     (1280x720)
+     9T15-26-10-745Z-262/TC-03  Invalid user login  Negative.png                                    
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  TC-05.cy.js                                                                     (3 of 5)
+
+
+  QA Helpdesk
+    ✓ TC-05 | Create support ticket | CRUD – Create (2245ms)
+
+
+  1 passing (3s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     2 seconds                                                                        │
+  │ Spec Ran:     TC-05.cy.js                                                                      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /tmp/help-fresh/QA_Helpdesk_Testing_Project/cypress/screenshots/passed/2026-12-0     (1280x720)
+     9T15-26-10-745Z-262/TC-05  Create support ticket  CRUD  Create.png                             
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  TC-06.cy.js                                                                     (4 of 5)
+
+
+  QA Helpdesk
+    ✓ TC-06 | View support ticket | CRUD – Read (1054ms)
+
+
+  1 passing (1s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     1 second                                                                         │
+  │ Spec Ran:     TC-06.cy.js                                                                      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /tmp/help-fresh/QA_Helpdesk_Testing_Project/cypress/screenshots/passed/2026-12-0     (1280x720)
+     9T15-26-10-745Z-262/TC-06  View support ticket  CRUD  Read.png                                 
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  TC-09.cy.js                                                                     (5 of 5)
+
+
+  QA Helpdesk
+    ✓ TC-09 | Search and filter tickets | Functional (1799ms)
+
+
+  1 passing (2s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     2 seconds                                                                        │
+  │ Spec Ran:     TC-09.cy.js                                                                      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /tmp/help-fresh/QA_Helpdesk_Testing_Project/cypress/screenshots/passed/2026-12-0     (1280x720)
+     9T15-26-10-745Z-262/TC-09  Search and filter tickets  Functional.png                           
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  TC-01.cy.js                              00:02        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  TC-03.cy.js                              00:01        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  TC-05.cy.js                              00:02        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  TC-06.cy.js                              00:01        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  TC-09.cy.js                              00:02        1        1        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:10        5        5        -        -        -  
+
